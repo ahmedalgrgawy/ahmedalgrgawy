@@ -8,13 +8,13 @@
 
  [![WhatsApp](https://img.shields.io/badge/WhatsApp-01067748430-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201067748430)
 
-- 🔭 I’m currently working on **Ahmed.dev**
+- 🔭 I’m currently working on **Algrgawy Tech**
 
 - 📝 You can Find my Resume available at [Ahmed Algrgawy Cv](https://docs.google.com/document/d/1ROwBTePcuJ1pL0LTjun2VcfKzky6Tr6yn_O8VjCNPkg/edit?usp=drive_link)
 
 - 👨‍💻 All of my projects are available at [My Repositories](https://github.com/ahmedalgrgawy?tab=repositories)
 
-- 💬 Ask me about **Nextjs - Tailwind - Express - MongoDB**
+- 💬 Ask me about **Fullstack Web Development** 
   
 - ⚡ Fun fact **I Love Playing Football - Watching Movies & Series**
 
