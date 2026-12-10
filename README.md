@@ -12,11 +12,11 @@
 
 - 📝 You can Find my Resume available at [Ahmed Algrgawy Cv](https://docs.google.com/document/d/1ROwBTePcuJ1pL0LTjun2VcfKzky6Tr6yn_O8VjCNPkg/edit?usp=drive_link)
 
-- 👨‍💻 All of my projects are available at [My Repositories](https://github.com/ahmedalgrgawy?tab=repositories)
+- 👨‍💻 All of my projects & experince are available at [Algrgawy Tech](https://algrgawy-tech.vercel.app/)
 
-- 💬 Ask me about **Fullstack Web Development** 
+- 💬 Ask me about **Software engineering & Full stack Web Development** 
   
-- ⚡ Fun fact **I Love Playing Football - Watching Movies & Series**
+- ⚡ Fun fact **I Love Watching Movies & Series**
 
 <h3 align="left">Connect with me:</h3>
 <div align="left">
